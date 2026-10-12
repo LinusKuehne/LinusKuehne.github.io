@@ -473,6 +473,11 @@ ninja.data = [{
           description: "",
           section: "Hikes",handler: () => {
               window.location.href = "/hikes/surenenpass/surenenpass/";
+            },},{id: "hikes-seewlisee",
+          title: 'Seewlisee',
+          description: "",
+          section: "Hikes",handler: () => {
+              window.location.href = "/hikes/seewlisee/seewlisee/";
             },},{id: "news-a-simple-inline-announcement",
           title: 'A simple inline announcement.',
           description: "",
